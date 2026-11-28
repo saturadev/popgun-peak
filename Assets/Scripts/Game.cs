@@ -911,7 +911,7 @@ namespace Popgun
             var scaler = cgo.AddComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1080, 1920);
-            scaler.matchWidthOrHeight = 0.5f;
+            scaler.matchWidthOrHeight = 0f; // scale by width: nothing clips on narrow phones
             cgo.AddComponent<GraphicRaycaster>();
             canvasRt = (RectTransform)cgo.transform;
 
